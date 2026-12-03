@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="DELETE">
+        <active>true</active>
+        <application display_value="Smart Safety">541cbedb47b457501a3ef8f4726d4339</application>
+        <filter/>
+        <name>Device Request</name>
+        <order>100</order>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles/>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 08:23:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2cad3e9f47b457501a3ef8f4726d43ea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Device Request</sys_name>
+        <sys_package display_value="Smart Safety" source="x_2059749_smart_0">7e94f6db477457501a3ef8f4726d4312</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Smart Safety">7e94f6db477457501a3ef8f4726d4312</sys_scope>
+        <sys_update_name>sys_ui_module_2cad3e9f47b457501a3ef8f4726d43ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 08:23:28</sys_updated_on>
+        <table>x_2059749_smart_0_device_request</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Smart Safety">7e94f6db477457501a3ef8f4726d4312</application>
+        <file_path/>
+        <instance_id>2ef844963b8cdf1816e44a8aa4e45ac3</instance_id>
+        <instance_name>dev458298</instance_name>
+        <merge_base/>
+        <name>sys_ui_module_2cad3e9f47b457501a3ef8f4726d43ea</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Smart Safety">541cbedb47b457501a3ef8f4726d4339</application><filter/><name>Device Request</name><order>100</order><path/><path_relative_to_root>false</path_relative_to_root><roles/><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-02 08:23:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2cad3e9f47b457501a3ef8f4726d43ea</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Device Request</sys_name><sys_package display_value="Smart Safety" source="x_2059749_smart_0">7e94f6db477457501a3ef8f4726d4312</sys_package><sys_policy/><sys_scope display_value="Smart Safety">7e94f6db477457501a3ef8f4726d4312</sys_scope><sys_update_name>sys_ui_module_2cad3e9f47b457501a3ef8f4726d43ea</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-02 08:23:28</sys_updated_on><table>x_2059749_smart_0_device_request</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload_hash>-833347873</payload_hash>
+        <record_name>Device Request</record_name>
+        <reverted_from/>
+        <source>ca6df69f47b457501a3ef8f4726d43bb</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 08:23:28</sys_created_on>
+        <sys_id>699efa9f47b457501a3ef8f4726d4339</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a235d9ff600000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 08:23:28</sys_updated_on>
+        <type>Module</type>
+        <update_guid>e59efa9f31b457502b3075e255779938</update_guid>
+        <update_guid_history>e59efa9f31b457502b3075e255779938:-833347873</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 09:12:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_module">sys_ui_module</sys_db_object>
+        <sys_id>33e078a80a78428b98a9b0a38d311839</sys_id>
+        <sys_metadata>2cad3e9f47b457501a3ef8f4726d43ea</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Device Request</sys_name>
+        <sys_package display_value="Smart Safety" source="x_2059749_smart_0">7e94f6db477457501a3ef8f4726d4312</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Smart Safety">7e94f6db477457501a3ef8f4726d4312</sys_scope>
+        <sys_scope_delete display_value="">00efa8ba7dfd489084278636236ca4e4</sys_scope_delete>
+        <sys_update_name>sys_ui_module_2cad3e9f47b457501a3ef8f4726d43ea</sys_update_name>
+        <sys_update_version display_value="sys_ui_module_2cad3e9f47b457501a3ef8f4726d43ea">699efa9f47b457501a3ef8f4726d4339</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 09:12:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

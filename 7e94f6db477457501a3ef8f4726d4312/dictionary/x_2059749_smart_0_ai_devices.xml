@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="24cd035f473857501a3ef8f4726d4305" extends="cmdb_ci" label="AI Devices" max_length="40" name="x_2059749_smart_0_ai_devices" type="collection">
+        <element label="Price" max_length="20" name="price" type="price"/>
+        <element choice="1" label="Device Category" max_length="255" name="device_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Smart Hats" sequence="2" value="Smart Hats"/>
+                <element inactive_on_update="false" label="AR Glasses" sequence="1" value="AR Glasses"/>
+                <element inactive_on_update="false" label="Environmental Sensors" sequence="3" value="Environmental Sensors"/>
+                <element inactive_on_update="false" label="Safety Drone" sequence="0" value="Safety Drone"/>
+            </choice>
+        </element>
+    </element>
+</database>
